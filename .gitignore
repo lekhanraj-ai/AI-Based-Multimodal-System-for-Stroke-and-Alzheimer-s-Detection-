@@ -1,0 +1,40 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Environment/secrets
+.env
+*.env
+
+# IDE
+.vscode/
+
+# Test/cache
+.pytest_cache/
+.mypy_cache/
+.coverage
+
+# Datasets
+datasets/raw/
+datasets/processed/
+datasets/approved/
+datasets/rejected/
+
+# Logs
+logs/
+
+# Trained model files
+*.pth
+*.pt
+*.ckpt
+
+# Generated outputs
+outputs/
+
+# Jupyter
+.ipynb_checkpoints/
